@@ -6,14 +6,33 @@
 </head>
 <body>
 
-    <h1>Gestión de clientes frecuentes</h1>
+    <h1>Gestión de clientes</h1>
 
-    <ul>
-        <li><a href="./insetar.php  ">Insertar cliente</a></li>
-        <li><a href="./listar.php">Listar clientes</a></li>
-        <li><a href="./clientes_frecuentes.php">Clientes frecuentes</a></li>
-        <li><a href="./exportar_csv.php">Exportar CSV</a></li>
-        <li><a href="./exportar_json.php">Exportar JSON</a></li>
-    </ul>
+    <form action="insertar.php" method="POST">
+
+        <label>Nombre:</label>
+        <input type="text" name="nombre" required>
+
+        <br><br>
+
+        <label>Apellidos:</label>
+        <input type="text" name="apellidos" required>
+
+        <br><br>
+
+        <button type="submit">Añadir cliente</button>
+
+    </form>
+
+    <br>
+
+    <a href="listar.php">Listar clientes</a>
+    <br>
+    <a href="clientes_frecuentes.php">Clientes frecuentes</a>
+    <br>
+    <a href="exportar_csv.php">Exportar CSV</a>
+    <br>
+    <a href="exportar_json.php">Exportar JSON</a>
+
 </body>
 </html>

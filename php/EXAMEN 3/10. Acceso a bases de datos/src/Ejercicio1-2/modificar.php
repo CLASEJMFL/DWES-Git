@@ -48,6 +48,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['DNI'])) {
     if (!$CLIENTE) {
         die("Cliente no encontrado");
     }
+
 } else {
 
     header("Location: clientes.php");
@@ -72,7 +73,6 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['DNI'])) {
 
         <h1>MODIFICAR CLIENTE</h1>
 
-
         <form class="formulario" method="POST" action="modificar.php">
 
             <table>
@@ -86,7 +86,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['DNI'])) {
                     <td>DNI</td>
                     <td>
                         <input type="text" name="DNI"
-                            value="<?php echo htmlspecialchars($CLIENTE['DNI']); ?>"
+                            value="<?php echo htmlspecialchars($CLIENTE['DNI'] ?? '', ENT_QUOTES, 'UTF-8'); ?>"
                             readonly>
                     </td>
                 </tr>
@@ -95,7 +95,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['DNI'])) {
                     <td>NOMBRE</td>
                     <td>
                         <input type="text" name="NOMBRE"
-                            value="<?php echo htmlspecialchars($CLIENTE['NOMBRE']); ?>"
+                            value="<?php echo htmlspecialchars($CLIENTE['NOMBRE'] ?? '', ENT_QUOTES, 'UTF-8'); ?>"
                             required>
                     </td>
                 </tr>
@@ -104,7 +104,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['DNI'])) {
                     <td>DIRECCION</td>
                     <td>
                         <input type="text" name="DIRECCION"
-                            value="<?php echo htmlspecialchars($CLIENTE['DIRECCION']); ?>"
+                            value="<?php echo htmlspecialchars($CLIENTE['DIRECCION'] ?? '', ENT_QUOTES, 'UTF-8'); ?>"
                             required>
                     </td>
                 </tr>
@@ -113,7 +113,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['DNI'])) {
                     <td>TELEFONO</td>
                     <td>
                         <input type="text" name="TELEFONO"
-                            value="<?php echo htmlspecialchars($CLIENTE['TELEFONO']); ?>"
+                            value="<?php echo htmlspecialchars($CLIENTE['TELEFONO'] ?? '', ENT_QUOTES, 'UTF-8'); ?>"
                             required>
                     </td>
                 </tr>
@@ -125,7 +125,6 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['DNI'])) {
             </button>
 
         </form>
-
 
         <br>
 

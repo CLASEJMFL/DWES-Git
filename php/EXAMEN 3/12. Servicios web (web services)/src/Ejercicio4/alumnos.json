@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "nombre": "Ana",
+        "grupo": "DAW1"
+    },
+    {
+        "id": 2,
+        "nombre": "Pedro",
+        "grupo": "DAW2"
+    }
+]

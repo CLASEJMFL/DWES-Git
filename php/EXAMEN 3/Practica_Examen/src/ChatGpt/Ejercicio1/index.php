@@ -19,8 +19,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
 <body>
     <h1>Alta de alumno</h1><?php if (isset($error)) echo '<p>' . htmlspecialchars($error) . '</p>'; ?>
-    <form method="post"><label>Nombre <input name="nombre" required></label>
-        <label>Calificación <input type="number" name="calificacion" min="0" max="10" step="0.01" required></label><button>Insertar</button>
+    <form method="post">
+        <label>Nombre <input name="nombre" required></label>
+        <label>Calificación <input type="number" name="calificacion" min="0" max="10" step="0.01" required></label>
+        <button>Insertar</button>
     </form>
     <p><a href="listar.php?limite=10">Ver alumnos</a></p>
 </body>

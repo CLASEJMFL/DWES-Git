@@ -85,6 +85,7 @@ CREATE TABLE IF NOT EXISTS videojuegos (
     genero VARCHAR(100) NOT NULL,
     precio DECIMAL(6,2) NOT NULL
 );
+
 INSERT INTO videojuegos (nombre, plataforma, genero, precio)
 SELECT 'Minecraft', 'PC', 'Sandbox', 19.99
 WHERE NOT EXISTS (SELECT 1 FROM videojuegos);
